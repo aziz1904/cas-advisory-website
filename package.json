@@ -1,0 +1,54 @@
+{
+  "name": "cas-advisory-website",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Production-ready website for CAS Advisory and CSCX.AI built with Astro, TailwindCSS, and TypeScript",
+  "author": "Aziz Camara <info@casadvisory.ca>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/casadvisory/website.git"
+  },
+  "homepage": "https://casadvisory.ai",
+  "keywords": [
+    "astro",
+    "tailwindcss",
+    "typescript",
+    "static-site",
+    "ai-advisory",
+    "customer-success",
+    "agentic-ai"
+  ],
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "lint": "eslint . --ext .js,.ts,.astro",
+    "format": "prettier --write .",
+    "audit:lighthouse": "npx lighthouse http://localhost:3000 --quiet --chrome-flags=--headless --only-categories=performance,accessibility,seo --output=json --output-path=./.reports/lh.json",
+    "deploy:aws": "./scripts/deploy-aws.sh",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:vercel": "vercel --prod"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@tailwindcss/vite": "^4.1.16",
+    "astro": "^4.16.18",
+    "tailwindcss": "^4.1.16",
+    "typescript": "^5.6.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "eslint": "^9.14.0",
+    "eslint-plugin-astro": "^1.2.4",
+    "prettier": "^3.3.3",
+    "prettier-plugin-astro": "^0.14.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

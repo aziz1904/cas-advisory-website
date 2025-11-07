@@ -1,0 +1,6 @@
+#!/bin/bash
+timestamp=$(date +'%Y-%m-%d_%H-%M-%S')
+cd /Users/azizcamara/Desktop/cas-advisory-website-backup-nov5
+tar --exclude='./node_modules' --exclude='./build' --exclude='./.git' --exclude='./backups' \
+    -czf ~/Desktop/website-backup-$timestamp.tar.gz .
+echo "✅ Website backed up to: ~/Desktop/website-backup-$timestamp.tar.gz"
